@@ -1,0 +1,51 @@
+saleId,date,productName,category,genre,channel,quantity,unitPrice,storeName,customerId
+SALE001,2024-01-15,Clean Code,Technology,Programming,STORE,2,45.99,Barnes Noble,CUST001
+SALE002,2024-01-15,JavaScript Guide,Technology,Programming,ONLINE,3,49.99,Amazon,CUST002
+SALE003,2024-01-15,To Kill a Mockingbird,Fiction,Novel,STORE,5,14.99,Waterstones,CUST003
+SALE004,2024-01-16,1984,Fiction,Novel,ONLINE,4,12.99,Amazon,CUST001
+SALE005,2024-01-16,Domain Driven Design,Technology,Software,STORE,1,59.99,Barnes Noble,CUST004
+SALE006,2024-01-16,The Da Vinci Code,Thriller,Mystery,ONLINE,6,16.99,Amazon,CUST005
+SALE007,2024-01-17,JavaScript Guide,Technology,Programming,STORE,2,52.99,Waterstones,CUST002
+SALE008,2024-01-17,Dune,SciFi,Adventure,ONLINE,3,18.99,Amazon,CUST006
+SALE009,2024-01-17,A Game of Thrones,Fantasy,Epic,STORE,4,17.99,Barnes Noble,CUST003
+SALE010,2024-01-18,Clean Code,Technology,Programming,ONLINE,5,42.99,Amazon,CUST007
+SALE011,2024-01-18,To Kill a Mockingbird,Fiction,Novel,STORE,2,15.99,Waterstones,CUST001
+SALE012,2024-01-18,The Lean Startup,Business,Mgmt,ONLINE,3,24.99,Amazon,CUST008
+SALE013,2024-01-19,Dune,SciFi,Adventure,STORE,2,19.99,Barnes Noble,CUST004
+SALE014,2024-01-19,1984,Fiction,Novel,ONLINE,7,11.99,Amazon,CUST009
+SALE015,2024-01-19,JavaScript Guide,Technology,Programming,STORE,1,54.99,Waterstones,CUST005
+SALE016,2024-01-22,A Game of Thrones,Fantasy,Epic,ONLINE,5,15.99,Amazon,CUST002
+SALE017,2024-01-22,The Da Vinci Code,Thriller,Mystery,STORE,3,18.99,Barnes Noble,CUST010
+SALE018,2024-01-22,The Pragmatic Programmer,Technology,Programming,ONLINE,4,49.99,Amazon,CUST006
+SALE019,2024-01-23,To Kill a Mockingbird,Fiction,Novel,STORE,3,14.99,Waterstones,CUST001
+SALE020,2024-01-23,Domain Driven Design,Technology,Software,ONLINE,2,57.99,Amazon,CUST003
+SALE021,2024-01-23,Dune,SciFi,Adventure,ONLINE,4,17.99,Amazon,CUST011
+SALE022,2024-01-24,The Lean Startup,Business,Mgmt,STORE,2,26.99,Barnes Noble,CUST007
+SALE023,2024-01-24,Clean Code,Technology,Programming,ONLINE,3,44.99,Amazon,CUST012
+SALE024,2024-01-24,1984,Fiction,Novel,STORE,6,13.99,Waterstones,CUST004
+SALE025,2024-01-25,A Game of Thrones,Fantasy,Epic,STORE,2,18.99,Barnes Noble,CUST005
+SALE026,2024-01-25,JavaScript Guide,Technology,Programming,ONLINE,4,48.99,Amazon,CUST008
+SALE027,2024-01-25,The Da Vinci Code,Thriller,Mystery,ONLINE,5,15.99,Amazon,CUST013
+SALE028,2024-01-26,The Pragmatic Programmer,Technology,Programming,STORE,1,52.99,Waterstones,CUST002
+SALE029,2024-01-26,To Kill a Mockingbird,Fiction,Novel,ONLINE,4,13.99,Amazon,CUST009
+SALE030,2024-01-26,Dune,SciFi,Adventure,STORE,3,20.99,Barnes Noble,CUST001
+SALE031,2024-01-29,Domain Driven Design,Technology,Software,ONLINE,1,59.99,Amazon,CUST014
+SALE032,2024-01-29,1984,Fiction,Novel,STORE,5,12.99,Waterstones,CUST006
+SALE033,2024-01-29,The Lean Startup,Business,Mgmt,ONLINE,4,23.99,Amazon,CUST010
+SALE034,2024-01-30,A Game of Thrones,Fantasy,Epic,ONLINE,6,16.99,Amazon,CUST003
+SALE035,2024-01-30,Clean Code,Technology,Programming,STORE,2,47.99,Barnes Noble,CUST015
+SALE036,2024-01-30,The Da Vinci Code,Thriller,Mystery,STORE,4,17.99,Waterstones,CUST007
+SALE037,2024-01-31,JavaScript Guide,Technology,Programming,ONLINE,3,50.99,Amazon,CUST011
+SALE038,2024-01-31,Dune,SciFi,Adventure,ONLINE,2,18.99,Amazon,CUST004
+SALE039,2024-01-31,To Kill a Mockingbird,Fiction,Novel,STORE,5,15.99,Barnes Noble,CUST012
+SALE040,2024-02-01,The Pragmatic Programmer,Technology,Programming,ONLINE,3,48.99,Amazon,CUST002
+SALE041,2024-02-01,1984,Fiction,Novel,ONLINE,8,11.99,Amazon,CUST008
+SALE042,2024-02-01,Domain Driven Design,Technology,Software,STORE,1,62.99,Waterstones,CUST005
+SALE043,2024-02-02,A Game of Thrones,Fantasy,Epic,STORE,3,19.99,Barnes Noble,CUST016
+SALE044,2024-02-02,Clean Code,Technology,Programming,ONLINE,4,43.99,Amazon,CUST013
+SALE045,2024-02-02,The Da Vinci Code,Thriller,Mystery,ONLINE,7,14.99,Amazon,CUST009
+SALE046,2024-02-05,Dune,SciFi,Adventure,STORE,4,21.99,Waterstones,CUST001
+SALE047,2024-02-05,The Lean Startup,Business,Mgmt,ONLINE,2,25.99,Amazon,CUST014
+SALE048,2024-02-05,JavaScript Guide,Technology,Programming,STORE,2,53.99,Barnes Noble,CUST006
+SALE049,2024-02-06,To Kill a Mockingbird,Fiction,Novel,ONLINE,6,12.99,Amazon,CUST017
+SALE050,2024-02-06,The Pragmatic Programmer,Technology,Programming,ONLINE,2,51.99,Amazon,CUST010
